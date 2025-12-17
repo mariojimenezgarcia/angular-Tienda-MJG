@@ -1,3 +1,3 @@
 export const environment = {
-  baseUrl: 'https://nest-tienda-mjg.onrender.com/api',
+  baseUrl: 'http://localhost:3000/api',
 };
